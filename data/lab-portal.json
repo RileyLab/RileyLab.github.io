@@ -3,18 +3,18 @@
     {
       "when": "2026-12-17T21:21:00.000Z",
       "level": "info",
-      "text": "Hi everyone,The Microbiology Holiday Reception will be on Thursday, December 17th from 4-6PM! Location: 14th Floor KRB",
-      "html": "Hi everyone,<div><br></div><div>The Microbiology Holiday Reception will be on Thursday, December 17th from 4-6PM!&nbsp;</div><div><br></div><div><b><u>Location:</u></b> 14th Floor KRB</div>",
+      "text": "The Microbiology Holiday Reception will be on Thursday, December 17th from 4-6PM! Location: 14th Floor KRB",
+      "html": "The Microbiology Holiday Reception will be on Thursday, December 17th from 4-6PM!&nbsp;<div><br></div><div><b><u>Location:</u></b> 14th Floor KRB</div>",
       "link": "",
       "header": "Microbiology Holiday Reception"
     },
     {
-      "when": "2026-11-10T15:13:25.553Z",
-      "level": "warn",
-      "text": "Hi everyone,We are currently running low on P200 pipette tips, and unfortunately, most of our usual suppliers are experiencing backorders, with availability not expected until at least early next year.Fortunately, I was able to secure a cost-effective alternative from MIDSCI: sterile, 200 µL filtered, low-retention pipette tips.Please take some time to try these tips and share your feedback on their performance and compatibility with our pipettes. If they work well for everyone, we may temporarily switch to this brand until our usual tips become available again.Thanks, everyone!",
-      "html": "<p>Hi everyone,</p><p>We are currently running low on P200 pipette tips, and unfortunately, most of our usual suppliers are experiencing backorders, with availability not expected until at least early next year.</p><p>Fortunately, I was able to secure a cost-effective alternative from MIDSCI: <strong>sterile, 200 µL filtered, low-retention pipette tips.</strong></p><p>Please take some time to try these tips and share your feedback on their performance and compatibility with our pipettes. If they work well for everyone, we may temporarily switch to this brand until our usual tips become available again.</p><p>Thanks, everyone!</p>",
+      "when": "2026-12-16T15:13:00.000Z",
+      "level": "info",
+      "text": "The I3H Holiday Party will be on Wednesday, December 16th from 4-6PM!Location: 3600 CCB RM11-102AB",
+      "html": "<p>The I3H Holiday Party will be on Wednesday, December 16th from 4-6PM!</p><p><b><u>Location:</u></b> 3600 CCB RM11-102AB</p>",
       "link": "",
-      "header": "P200 Pipette Tips in Backorder Until Feb. 2027"
+      "header": "I3H Holiday Party on December 16th"
     }
   ],
   "googleCalendarApiKey": "AIzaSyAa4jpvXpGr5HMrFmfIgXsZOYntE18qwpQ",
